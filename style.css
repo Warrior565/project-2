@@ -1,0 +1,89 @@
+@font-face{
+    font-family: apple;
+    src:url(./sf.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: apple;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+   
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(249, 239, 239);
+}
+
+#nav{
+    height: 65px;
+    width: 100%;
+    background-color: rgb(21, 20, 20);
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap:50px;
+    
+}
+
+h4{
+    color: white;
+    font-size: 20px;
+}
+
+i{
+    color: white;
+    font-size:20px;
+}
+
+#center{
+    height: 70%;
+    width: 100%;
+    text-align: center;  
+    padding: 50px;
+    background-image:url(./image.png);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+#center h1{
+    color: white; 
+    font-size: 60px; 
+    font-weight: 600;
+
+  
+}
+
+#center h5{
+    color: white; 
+    font-size: 30px;
+    font-weight: 400; 
+    margin: 10px;
+}
+
+#btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    
+    }
+
+    #btn button{
+        background-color: royalblue;
+        color: white;
+        padding: 15px 25px;
+        border-radius: 50px;
+        border: none;
+        font-size: 20px;
+        font-weight: 500;;
+    }
